@@ -28,7 +28,7 @@ jobs:
           git add -A
           git diff --cached --quiet || { git commit -m "Ekstrak zip"; git push; }
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: 17 }
+        with: { distribution: temurin, java-version: 21 }
       - uses: subosito/flutter-action@v2
         with: { channel: stable }
       - name: Build APK
