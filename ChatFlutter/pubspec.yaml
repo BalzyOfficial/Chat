@@ -1,0 +1,16 @@
+name: com
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter: {sdk: flutter}
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  supabase_flutter: ^2.8.0
+  flutter_webrtc: ^1.0.0
+  image_picker: ^1.1.0
+  video_player: ^2.9.0
+flutter:
+  uses-material-design: true
